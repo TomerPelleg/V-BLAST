@@ -1,6 +1,6 @@
 # V-BLAST Implementations and Experiments
 
-The following repository is the code for the paper <TODO - CHANGE AFTER PUBLICATION>. The main feature is taking a
+The following repository is the code for the paper [High-Performance Algorithms for Computing the V-BLAST Permutation](https://arxiv.org/abs/2611.33028)_. The main feature is taking a
 matrix, and computing a
 permutation of the columns. The permutations are either V-BLAST, or some other permutations which we claim have similar
 properties. This project uses `uv`, and assumes you have it installed.
@@ -15,7 +15,7 @@ This project has various implementations of V-BLAST both in Python and in C. The
 | `chang_paige.py`       | Based on Chang and Paige algorithms                                                                                                        | [doi:10.1016/j.apnum.2007.01.008](https://doi.org/10.1016/j.apnum.2007.01.008) | 
 | `chang_paige_paper.py` | Same as the above, but with the notations we had in our paper (used to check we didn't have errors)                                        | [doi:10.1016/j.apnum.2007.01.008](https://doi.org/10.1016/j.apnum.2007.01.008) |
 | `computing_inverse.py` | Loosely Based on Benesty, Chen, and Huang Paper                                                                                            | [doi:10.1109/tsp.2003.812897](https://doi.org/10.1109/tsp.2003.812897)        | 
-| `householder.py`       | Our contribution. The same idea as Chang and Paige, but we use Householder reflections and not Givens rotations                            | CHANGE AFTER PUBLICATION                                                       |
+| `householder.py`       | Our contribution. The same idea as Chang and Paige, but we use Householder reflections and not Givens rotations                            | [High-Performance Algorithms for Computing the V-BLAST Permutation](https://arxiv.org/abs/2611.33028)                                                       |
 | `naive.py`             | Naive implementation that in any step takes the column maximizing the current diagonal element. Has worse complexity O(n^4) and not O(n^3) | -                                                                              |
 
 We also have approximate V-BLAST algorithms: algorithms that compute permutations that are claimed to have similar
@@ -25,7 +25,7 @@ directory.
 | File Name                     | Explanation      | Source (Paper)                                                 |
 |-------------------------------|------------------|----------------------------------------------------------------|
 | `sqrd.py`                     | Based on SQRD    | [doi:10.1049/el:20010899](https://doi.org/10.1049/el:20010899) | 
-| `repeated_random_sampling.py` | Our contribution | CHANGE AFTER PUBLICATION                                       |
+| `repeated_random_sampling.py` | Our contribution | [High-Performance Algorithms for Computing the V-BLAST Permutation](https://arxiv.org/abs/2611.33028)                                       |
 
 ### C code
 
